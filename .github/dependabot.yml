@@ -7,6 +7,16 @@ updates:
     # Check the npm registry for updates every day (weekdays)
     schedule:
       interval: "daily"
+    # One PR per run for non-major bumps. Separate PRs all touch package-lock.json, so
+    # merging any one conflicts the rest and re-runs CI on every rebase. Majors stay
+    # ungrouped so each breaking change gets its own review.
+    groups:
+      npm-minor-and-patch:
+        applies-to: version-updates
+        update-types: ["minor", "patch"]
+      npm-security-minor-and-patch:
+        applies-to: security-updates
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
