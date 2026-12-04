@@ -25,7 +25,6 @@
     "jquery": "^4.0.0",
     "jquery-lazy": "^1.7.11",
     "material-design-icons-iconfont": "^6.1.0",
-    "npm": "^11.12.0",
     "simpleweather": "^3.1.0",
     "w3-css": "^4.1.0"
   },
@@ -37,6 +36,7 @@
     "css-minimizer-webpack-plugin": "^8.0.0",
     "eslint": "^10.0.3",
     "eslint-plugin-html": "^8.1.4",
+    "globals": "^17.15.0",
     "html-minifier": "^4.0.0",
     "html-webpack-plugin": "^5.6.6",
     "mini-css-extract-plugin": "^2.10.1",
@@ -46,7 +46,6 @@
     "webpack-cli": "^7.0.2",
     "webpack-dev-server": "^5.2.7",
     "webpack-manifest-plugin": "^6.0.1",
-    "webpack-material-design-icons": "^0.1.0",
     "webpack-pwa-manifest": "^4.3.0",
     "workbox-webpack-plugin": "^7.4.1"
   }
