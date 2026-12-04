@@ -3,10 +3,11 @@
   "version": "2.0.0",
   "description": "A responsive webapp that organizes site bookmarks and other useful data into a grid of cards",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
     "build": "webpack",
     "start": "webpack --watch",
-    "serve": "webpack serve"
+    "serve": "webpack serve",
+    "test:e2e": "playwright test"
   },
   "repository": {
     "type": "git",
@@ -31,6 +32,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@microsoft/eslint-formatter-sarif": "^3.1.0",
+    "@playwright/test": "^1.65.2",
     "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^7.1.4",
     "css-minimizer-webpack-plugin": "^8.0.0",
@@ -39,9 +41,11 @@
     "globals": "^17.15.0",
     "html-minifier": "^4.0.0",
     "html-webpack-plugin": "^5.6.6",
+    "jsdom": "^31.0.1",
     "mini-css-extract-plugin": "^2.10.1",
     "style-loader": "^4.0.0",
     "terser-webpack-plugin": "^5.4.0",
+    "vitest": "^5.1.2",
     "webpack": "^5.105.4",
     "webpack-cli": "^7.3.1",
     "webpack-dev-server": "^6.1.0",
