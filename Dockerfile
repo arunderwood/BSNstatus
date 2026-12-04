@@ -2,7 +2,7 @@ FROM node:20 as BUILD
 WORKDIR /build
 
 COPY package-lock.json package.json ./
-RUN npm install
+RUN --mount=type=cache,target=/root/.npm npm ci --prefer-offline --no-audit --no-fund
 COPY . ./
 RUN npm run build
 
