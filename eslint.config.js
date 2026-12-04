@@ -19,6 +19,13 @@ export default [
         rules: js.configs.recommended.rules
     },
     {
+        // Tooling config and Playwright specs run in Node, not the browser.
+        files: ["*.config.js", "test/e2e/**/*.js"],
+        languageOptions: {
+            globals: globals.node,
+        },
+    },
+    {
         "plugins": {
             html: html
         },

@@ -67,3 +67,20 @@ OR run webpack in _watch_ mode to rebuild continuously
 ```
 npm run serve
 ```
+
+## Testing
+
+Unit tests run under [Vitest](https://vitest.dev/) with jsdom:
+
+```
+npm test
+```
+
+The browser smoke test uses [Playwright](https://playwright.dev/). It starts the webpack dev server on port 4173 and checks the page in headless Chromium. Install the browser once, then run it:
+
+```
+npx playwright install chromium
+npm run test:e2e
+```
+
+Both suites run on every pull request through `.github/workflows/test.yml`.
