@@ -60,12 +60,15 @@ module.exports = {
             filename: '[name].css',
             chunkFilename: '[id].css'
         }),
+        // jQuery 4 resolves to an ES module here, so a bare 'jquery' would
+        // provide the module namespace to the legacy plugins instead of the
+        // jQuery function; take the default export explicitly.
         new webpack.ProvidePlugin({
-            $: 'jquery',
-            'jQuery': 'jquery',
-            'window.jQuery': 'jquery',
-            'window.$': 'jquery'
-        }), 
+            $: ['jquery', 'default'],
+            'jQuery': ['jquery', 'default'],
+            'window.jQuery': ['jquery', 'default'],
+            'window.$': ['jquery', 'default']
+        }),
         new HtmlWebpackPlugin({
             favicon: 'src/images/favicon.png',
             template: 'src/index.html',
