@@ -1,4 +1,4 @@
-FROM node:20 as BUILD
+FROM node:26 as BUILD
 WORKDIR /build
 
 COPY package-lock.json package.json ./
